@@ -86,4 +86,3 @@ erDiagram
 - **Revenue uses current list price** (`OrderQuantity × dim_products[Price]`). The source has no transactional price, so historical price changes and discounts are not reflected.
 - **Returns cannot be attributed to customers:** `fact_returns` has no customer or order key. Customer-level return analysis would need an order-line link in the source.
 - **The ×1.1 growth target is a placeholder.** In production this would come from a budget table or a What-if parameter.
-- **Data is synthetic** (Maven Analytics AdventureWorks training dataset). Customer names and emails are fictitious.
