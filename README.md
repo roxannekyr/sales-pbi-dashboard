@@ -1,4 +1,4 @@
-# Sales Performance Dashboard (Power BI)
+# Sales Performance Dashboard in Power BI
 
 An executive sales dashboard for a multinational bike and outdoor-gear retailer. It tracks revenue, profit, orders and returns against month-over-month targets, and lets users drill from the executive view down to products, customers and countries.
 
