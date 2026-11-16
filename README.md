@@ -27,7 +27,7 @@ Data covers **Jan 2020 – Jun 2022**: 56,046 order lines, 25,164 orders, 17,416
 - **Two markets carry the business:** United States (31.9%) and Australia (29.8%) account for ~62% of revenue.
 - **Healthy unit economics:** 42% gross margin overall.
 
-> These numbers are calculated from the model. Revenue = quantity × current list price (see [Assumptions](#assumptions--limitations)).
+> These numbers are calculated from the model. Revenue = quantity × current list price .
 
 ## Report pages
 
