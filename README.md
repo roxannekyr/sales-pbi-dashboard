@@ -38,16 +38,13 @@ Data covers **Jan 2020 – Jun 2022**: 56,046 order lines, 25,164 orders, 17,416
 | **Product Detail** | Product-level target tracking | Gauges vs monthly target (auto-scoped to latest month), profit/returns trends, product slicer |
 | **Map** | Geographic distribution | Orders by country with continent slicer |
 
-<details>
-<summary>📸 More screenshots</summary>
+📸 More screenshots
 
 ![Customer Detail](images/customer_details.png)
 
 ![Product Detail](images/product_details.png)
 
 ![Map](images/map.png)
-
-</details>
 
 ## Data model
 
