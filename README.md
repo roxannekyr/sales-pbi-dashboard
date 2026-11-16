@@ -50,20 +50,7 @@ Data covers **Jan 2020 – Jun 2022**: 56,046 order lines, 25,164 orders, 17,416
 
 Star schema with two fact tables sharing conformed dimensions. The product dimension is snowflaked (product → subcategory → category) to keep the source lookups intact. All relationships are single-direction, many-to-one.
 
-```mermaid
-erDiagram
-    fact_sales }o--|| dim_rolling_calendar : OrderDate
-    fact_sales }o--|| dim_customers : CustomerKey
-    fact_sales }o--|| dim_products : ProductKey
-    fact_sales }o--|| dim_territory : TerritoryKey
-    fact_returns }o--|| dim_rolling_calendar : ReturnDate
-    fact_returns }o--|| dim_products : ProductKey
-    fact_returns }o--|| dim_territory : TerritoryKey
-    dim_products }o--|| dim_product_subcategories : SubcategoryKey
-    dim_product_subcategories }o--|| dim_product_categories : CategoryKey
-```
-
-![Model view](docs/images/05_model_view.png)
+![Model view](images/model_view.png)
 
 | Table | Rows | Grain |
 |-------|-----:|-------|
