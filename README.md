@@ -4,7 +4,7 @@ An executive sales dashboard for a multinational bike and outdoor-gear retailer.
 
 **Stack:** Power BI Desktop · Power Query (M) · DAX · star schema modeling 
 
-![Executive Dashboard](docs/images/01_executive_dashboard.png)
+![Executive Dashboard](images/executive_dashboard.png)
 
 ---
 
