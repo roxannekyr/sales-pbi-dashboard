@@ -42,9 +42,9 @@ Data covers **Jan 2020 – Jun 2022**: 56,046 order lines, 25,164 orders, 17,416
 
 ![Customer Detail](images/customer_details.png)
 
-![Product Detail](images/product_details.png)
-
 ![Map](images/map.png)
+
+![Product Detail](images/product_details.png)
 
 ## Data model
 
